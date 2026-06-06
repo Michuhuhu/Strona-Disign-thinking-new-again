@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CareDot Dashboard</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:#f4f7fb;
+padding:30px;
+color:#1f2937;
+}
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:30px;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+color:#2563eb;
+}
+
+.profile{
+width:45px;
+height:45px;
+border-radius:50%;
+background:#dbeafe;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:600;
+}
+
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:20px;
+padding:24px;
+box-shadow:0 4px 20px rgba(0,0,0,.05);
+}
+
+.status{
+display:flex;
+align-items:center;
+gap:12px;
+margin-top:15px;
+}
+
+.dot{
+width:14px;
+height:14px;
+border-radius:50%;
+background:#22c55e;
+}
+
+.status-text{
+font-size:22px;
+font-weight:600;
+}
+
+.health-score{
+font-size:52px;
+font-weight:700;
+color:#2563eb;
+margin-top:10px;
+}
+
+.stats{
+display:flex;
+justify-content:space-between;
+margin-top:20px;
+}
+
+.stat{
+text-align:center;
+}
+
+.stat h3{
+font-size:14px;
+color:#6b7280;
+}
+
+.stat p{
+font-size:24px;
+font-weight:700;
+margin-top:5px;
+}
+
+.map{
+height:300px;
+border-radius:16px;
+background:
+linear-gradient(rgba(255,255,255,.7),rgba(255,255,255,.7)),
+url('https://maps.gstatic.com/tactile/basepage/pegman_sherlock.png');
+background-color:#dbeafe;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:22px;
+font-weight:600;
+color:#2563eb;
+}
+
+.alert{
+padding:15px;
+border-radius:12px;
+margin-top:12px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.red{
+background:#fee2e2;
+color:#b91c1c;
+}
+
+.orange{
+background:#fef3c7;
+color:#92400e;
+}
+
+.green{
+background:#dcfce7;
+color:#166534;
+}
+
+.alert-title{
+font-weight:600;
+}
+
+.alert-time{
+font-size:13px;
+}
+
+.button{
+margin-top:20px;
+width:100%;
+padding:14px;
+border:none;
+background:#2563eb;
+color:white;
+border-radius:12px;
+font-size:16px;
+font-weight:600;
+cursor:pointer;
+}
+
+.button:hover{
+background:#1d4ed8;
+}
+
+.footer{
+margin-top:20px;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+}
+
+.quick{
+background:white;
+padding:18px;
+border-radius:16px;
+text-align:center;
+box-shadow:0 4px 20px rgba(0,0,0,.05);
+}
+
+.quick h4{
+margin-top:10px;
+}
+
+@media(max-width:900px){
+
+.grid{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<div class="logo">CareDot</div>
+<div class="profile">A</div>
+</div>
+
+<div class="grid">
+
+<div class="card">
+
+<h2>Status Seniora</h2>
+
+<div class="status">
+<div class="dot"></div>
+<div class="status-text">Wszystko OK</div>
+</div>
+
+<div class="health-score">
+92
+</div>
+
+<p>Health Score</p>
+
+<div class="stats">
+
+<div class="stat">
+<h3>Kroki</h3>
+<p>4 825</p>
+</div>
+
+<div class="stat">
+<h3>Sen</h3>
+<p>7.4h</p>
+</div>
+
+<div class="stat">
+<h3>Aktywność</h3>
+<p>85%</p>
+</div>
+
+</div>
+
+<button class="button">
+Skontaktuj się z seniorem
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>Lokalizacja Seniora</h2>
+
+<div class="map">
+📍 Zagreb, Croatia
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Centrum Alertów</h2>
+
+<div class="alert red">
+<div>
+<div class="alert-title">Wykryto upadek</div>
+<div class="alert-time">Dzisiaj 08:42</div>
+</div>
+🚨
+</div>
+
+<div class="alert orange">
+<div>
+<div class="alert-title">Brak aktywności</div>
+<div class="alert-time">2 godziny temu</div>
+</div>
+⚠️
+</div>
+
+<div class="alert green">
+<div>
+<div class="alert-title">SOS rozwiązany</div>
+<div class="alert-time">Wczoraj</div>
+</div>
+✅
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Ostatnia aktywność</h2>
+
+<p style="margin-top:15px;">
+Senior poruszał się po mieszkaniu o godzinie 11:23.
+</p>
+
+<p style="margin-top:15px;">
+Ostatnia lokalizacja została zaktualizowana 5 minut temu.
+</p>
+
+<p style="margin-top:15px;">
+Nie wykryto niepokojących zdarzeń.
+</p>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+<div class="quick">
+📍
+<h4>Mapa</h4>
+</div>
+
+<div class="quick">
+❤️
+<h4>Zdrowie</h4>
+</div>
+
+<div class="quick">
+🚨
+<h4>Alerty</h4>
+</div>
+
+</div>
+
+</body>
+</html>
